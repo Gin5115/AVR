@@ -1,383 +1,231 @@
 <!DOCTYPE html>
-<html lang="en" id="html-element">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      A.V.R. Real Estate & Housing – Approved Plots & Properties in Chennai
-    </title>
+    <title>A.V.R. Real Estate &amp; Housing – Plots, Farm Land and Industrial Land near Sriperumbudur</title>
+    <meta name="description" content="A.V.R. Real Estate &amp; Housing, Mevalurkuppam – approved plots, farm land, industrial land, warehouses and industrial sheds. Trusted for 20+ years. Call 98418 65705." />
+    <meta name="theme-color" content="#FBF8F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)" />
 
-    <!-- Meta Description for SEO -->
-    <meta
-      name="description"
-      content="A.V.R. Real Estate & Housing in Chennai – approved plots, farmland, warehouses, and industrial properties. Trusted for 20+ years."
-    />
-
-    <!-- Open Graph (Facebook & LinkedIn) -->
-    <meta
-      property="og:title"
-      content="A.V.R. Real Estate & Housing – Chennai"
-    />
-    <meta
-      property="og:description"
-      content="Approved plots, farmland, industrial land & housing solutions in Chennai. Trusted for 20+ years."
-    />
-    <meta
-      property="og:image"
-      content="https://avrrealestate.in/images/logo.png"
-    />
+    <meta property="og:title" content="A.V.R. Real Estate &amp; Housing" />
+    <meta property="og:description" content="Approved plots, farm land, industrial land, warehouses and sheds near Sriperumbudur. Trusted for 20+ years." />
+    <meta property="og:image" content="https://avrrealestate.in/images/og-office.jpg" />
     <meta property="og:url" content="https://avrrealestate.in" />
     <meta property="og:type" content="website" />
-
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="A.V.R. Real Estate & Housing – Chennai"
-    />
-    <meta
-      name="twitter:description"
-      content="Approved plots, farmland, warehouses, and industrial properties in Chennai."
-    />
-    <meta
-      name="twitter:image"
-      content="https://avrrealestate.in/images/logo.png"
-    />
+    <meta name="twitter:title" content="A.V.R. Real Estate &amp; Housing" />
+    <meta name="twitter:description" content="Approved plots, farm land, industrial land, warehouses and sheds near Sriperumbudur." />
+    <meta name="twitter:image" content="https://avrrealestate.in/images/og-office.jpg" />
 
-    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
     <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
-    <!-- Google Analytics - GTAG.js -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-XNZ8FT3V3G"
-    ></script>
+    <!-- Sets light or dark mode before the page draws, so it never flashes -->
+    <script>
+      (function () {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.className = "js " + t;
+      })();
+    </script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XNZ8FT3V3G"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
+      function gtag() { dataLayer.push(arguments); }
       gtag("js", new Date());
       gtag("config", "G-XNZ8FT3V3G");
     </script>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Font Awesome Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
-
-    <!-- Custom Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
 
-    <!-- Organization Schema Markup (helps show logo in Google results) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
+        "@type": "RealEstateAgent",
         "name": "A.V.R. Real Estate & Housing",
         "url": "https://avrrealestate.in",
-        "logo": "https://avrrealestate.in/images/logo.png",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-9841865704",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": "en"
+        "logo": "https://avrrealestate.in/images/logo-512.png",
+        "image": "https://avrrealestate.in/images/og-office.jpg",
+        "telephone": "+91-9841865705",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Venkateswara Nagar, Mevalurkuppam",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
         },
+        "hasMap": "https://maps.app.goo.gl/RYyqAegdbvRDVE7eA",
         "sameAs": ["https://maps.app.goo.gl/RYyqAegdbvRDVE7eA"]
       }
     </script>
   </head>
   <body>
-    <!-- Header Section -->
-    <header>
-      <nav class="container">
-        <!-- Updated logo with image -->
-        <a href="/" class="logo">
-          <img src="images/logozoom2.png" alt="A.V.R. Real Estate Logo" />
+    <header class="hdr">
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <img class="lg-l" src="images/logo.svg" alt="A.V.R. logo" width="46" height="46" />
+          <img class="lg-d" src="images/logo-dark.svg" alt="" width="46" height="46" />
+          <span class="bn-l">A.V.R. Real Estate &amp; Housing</span><span class="bn-s">A.V.R. Housing</span>
         </a>
-
-        <div class="nav-links">
+        <nav class="nav" id="nav" aria-label="Main">
           <a href="#services">Services</a>
-          <a href="#about">About Us</a>
-          <a href="#testimonials">Testimonials</a>
+          <a href="#requirements" data-req hidden>Requirements</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
           <a href="#contact">Contact</a>
-        </div>
-        <div class="nav-controls">
-          <button
-            id="theme-toggle"
-            class="theme-toggle"
-            aria-label="Toggle dark mode"
-          >
-            <i class="fas fa-moon"></i>
-            <i class="fas fa-sun"></i>
-          </button>
-          <div class="mobile-menu-button">
-            <button id="menu-btn" aria-label="Open menu" aria-expanded="false">
-              <i class="fas fa-bars fa-lg"></i>
-            </button>
-          </div>
-        </div>
-      </nav>
-      <!-- Mobile Menu Dropdown -->
-      <div id="mobile-menu">
-        <a href="#services">Services</a>
-        <a href="#about">About Us</a>
-        <a href="#testimonials">Testimonials</a>
-        <a href="#contact">Contact</a>
+        </nav>
+        <button type="button" class="tbtn" id="theme-toggle" aria-label="Switch between light and dark mode"><svg class="ico moon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg><svg class="ico sun" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg></button>
+        <a class="hcall" href="tel:+919841865705"><svg class="ico" width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,117.39,96c-.18.27-.37.52-.57.77L96,121.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,231.88,175.08Z"/></svg><span class="lb">98418 65705</span></a>
+        <button type="button" class="tbtn menu" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
       </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero-bg">
-      <div class="hero-content">
-        <h1>A.V.R. Real Estate & Housing</h1>
-        <p>Your Trusted Partner in Property</p>
-      </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="section bg-white">
-      <div class="container">
-        <div class="section-header fade-in-element">
-          <h2>Our Services</h2>
-          <p>We offer a wide range of real estate services.</p>
-        </div>
-        <div class="services-grid">
-          <!-- Service Cards... -->
-          <div class="service-card fade-in-element">
-            <div class="icon-blue">
-              <i class="fas fa-map-marked-alt fa-3x"></i>
+    <main id="top">
+      <section class="hero">
+        <div class="wrap">
+          <div>
+            <p class="kick r1"><svg class="ico" width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"/></svg> Mevalurkuppam, near Sriperumbudur</p>
+            <h1 class="r2">Your trusted partner in <em>property.</em></h1>
+            <div class="cta r3">
+              <a class="callbtn" href="tel:+919841865705"><span class="ci"><svg class="ico" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,117.39,96c-.18.27-.37.52-.57.77L96,121.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,231.88,175.08Z"/></svg></span><span><small>Call now</small><b>98418 65705</b></span></a>
+              <a class="wabtn" href="https://wa.me/919841865705" target="_blank" rel="noopener"><svg class="ico" width="26" height="26" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></svg>WhatsApp us</a>
             </div>
-            <h3>Approved Plots</h3>
-            <p>
-              Secure and government-approved plots for your dream home or
-              investment. We handle both buying and selling.
-            </p>
-          </div>
-          <div class="service-card fade-in-element">
-            <div class="icon-green"><i class="fas fa-leaf fa-3x"></i></div>
-            <h3>Farm Land</h3>
-            <p>
-              Expansive acres of fertile farm land perfect for agriculture or a
-              peaceful retreat from the city.
-            </p>
-          </div>
-          <div class="service-card fade-in-element">
-            <div class="icon-yellow"><i class="fas fa-industry fa-3x"></i></div>
-            <h3>Industrial Land</h3>
-            <p>
-              Strategically located industrial lands for setting up your
-              factories, warehouses, and businesses.
-            </p>
-          </div>
-          <div class="service-card fade-in-element">
-            <div class="icon-purple">
-              <i class="fas fa-warehouse fa-3x"></i>
+            <div class="trust r4">
+              <div><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg></span><b>5.0</b>&nbsp;on Google</div>
+              <div><svg class="ico" width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></svg><b>20+ years</b>&nbsp;experience</div>
             </div>
-            <h3>Warehouses</h3>
-            <p>
-              Spacious and secure warehouses available for buying, selling, and
-              rental to suit your storage needs.
-            </p>
           </div>
-          <div class="service-card fade-in-element">
-            <div class="icon-red"><i class="fas fa-cogs fa-3x"></i></div>
-            <h3>Industrial Sheds</h3>
-            <p>
-              We facilitate buying, selling, and rental of industrial sheds for
-              various commercial purposes.
-            </p>
-          </div>
-          <div class="service-card fade-in-element">
-            <div class="icon-teal"><i class="fas fa-handshake fa-3x"></i></div>
-            <h3>Buying & Selling</h3>
-            <p>
-              Expert assistance in buying and selling properties, ensuring a
-              smooth and transparent transaction process.
-            </p>
+          <div class="frame">
+            <div class="ph"><img src="images/office.webp" alt="The A.V.R. Housing office in Venkateswara Nagar, Mevalurkuppam" width="1360" height="1017" fetchpriority="high" /></div>
+            <a class="visit" href="https://maps.app.goo.gl/RYyqAegdbvRDVE7eA" target="_blank" rel="noopener"><span class="pin"><svg class="ico" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"/></svg></span><span><b>Visit the office</b><span>Venkateswara Nagar, Mevalurkuppam</span></span></a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="container about-container">
-        <div class="about-image fade-in-element">
-          <img
-            src="images/avroffice.webp"
-            alt="A.V.R. Real Estate Office"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x400/e2e8f0/4a5568?text=Image+Not+Found';"
-          />
+      <section class="sec band" id="services">
+        <div class="wrap">
+          <div class="sh reveal"><h2>Our Services</h2><p>We offer a wide range of real estate services.</p></div>
+          <div class="grid3">
+          <article class="card reveal" style="--d:0ms">
+            <div class="im"><img src="images/land-plots.webp" alt="Aerial view of an approved plot layout" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M160,72V216L96,184V40Z" opacity="0.2"/><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg></div><h3>Approved Plots</h3><p>Secure and government-approved plots for your dream home or investment. We handle both buying and selling.</p></div>
+          </article>
+          <article class="card reveal" style="--d:80ms">
+            <div class="im"><img src="images/land-farm.webp" alt="Paddy fields with coconut trees" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M138.54,149.46C106.62,96.25,149.18,43.05,239.63,48.37,245,138.82,191.75,181.39,138.54,149.46ZM16.26,88.26c-3.8,64.61,34.21,95,72.21,72.21C111.27,122.47,80.87,84.46,16.26,88.26Z" opacity="0.2"/><path d="M247.63,47.89a8,8,0,0,0-7.52-7.52c-51.76-3-93.32,12.74-111.18,42.22-11.8,19.48-11.78,43.16-.16,65.74a71.37,71.37,0,0,0-14.17,26.95L98.33,159c7.82-16.33,7.52-33.36-1-47.49C84.09,89.73,53.62,78,15.79,80.27a8,8,0,0,0-7.52,7.52c-2.23,37.83,9.46,68.3,31.25,81.5A45.82,45.82,0,0,0,63.44,176,54.58,54.58,0,0,0,87,170.33l25,25V224a8,8,0,0,0,16,0V194.51a55.61,55.61,0,0,1,12.27-35,73.91,73.91,0,0,0,33.31,8.4,60.9,60.9,0,0,0,31.83-8.86C234.89,141.21,250.67,99.65,247.63,47.89ZM86.06,146.74l-24.41-24.4a8,8,0,0,0-11.31,11.31l24.41,24.41c-9.61,3.18-18.93,2.39-26.94-2.46C32.47,146.31,23.79,124.32,24,96c28.31-.25,50.31,8.47,59.6,23.81C88.45,127.82,89.24,137.14,86.06,146.74Zm111.06-1.36c-13.4,8.11-29.15,8.73-45.15,2l53.69-53.7a8,8,0,0,0-11.31-11.32L140.65,136c-6.76-16-6.15-31.76,2-45.15,13.94-23,47-35.8,89.33-34.83C232.94,98.34,220.14,131.44,197.12,145.38Z"/></svg></div><h3>Farm Land</h3><p>Expansive acres of fertile farm land perfect for agriculture or a peaceful retreat from the city.</p></div>
+          </article>
+          <article class="card reveal" style="--d:160ms">
+            <div class="im"><img src="images/land-ind.webp" alt="Walled industrial land beside a highway" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,136v80H40V88l64,48V88l64,48Z" opacity="0.2"/><path d="M116,176a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h28A8,8,0,0,1,116,176Zm60-8H148a8,8,0,0,0,0,16h28a8,8,0,0,0,0-16Zm64,48a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16h8V88a8,8,0,0,1,12.8-6.4L96,120V88a8,8,0,0,1,12.8-6.4l38.74,29.05L159.1,29.74A16.08,16.08,0,0,1,174.94,16h18.12A16.08,16.08,0,0,1,208.9,29.74l15,105.13s.08.78.08,1.13v72h8A8,8,0,0,1,240,216Zm-77.86-94.4,8.53,6.4h36.11L193.06,32H174.94ZM48,208H208V144H168a8,8,0,0,1-4.8-1.6l-14.4-10.8,0,0L112,104v32a8,8,0,0,1-12.8,6.4L48,104Z"/></svg></div><h3>Industrial Land</h3><p>Strategically located industrial lands for setting up your factories, warehouses, and businesses.</p></div>
+          </article>
+          <article class="card reveal" style="--d:0ms">
+            <div class="im"><img src="images/land-ware.webp" alt="A warehouse with trucks at the loading bay" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M184,128v64H72V128Z" opacity="0.2"/><path d="M240,184h-8V57.9l9.67-2.08a8,8,0,1,0-3.35-15.64l-224,48A8,8,0,0,0,16,104a8.16,8.16,0,0,0,1.69-.18L24,102.47V184H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,99,216,61.33V184H192V128a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40Zm136,53H80V136h96ZM80,168h96v16H80Z"/></svg></div><h3>Warehouses</h3><p>Spacious and secure warehouses available for buying, selling, and rental to suit your storage needs.</p></div>
+          </article>
+          <article class="card reveal" style="--d:80ms">
+            <div class="im"><img src="images/land-shed.webp" alt="An industrial shed with roller shutters" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M184,136v64H72V136Z" opacity="0.2"/><path d="M240,192h-8V98.67a16,16,0,0,0-7.12-13.31l-88-58.67a16,16,0,0,0-17.75,0l-88,58.67A16,16,0,0,0,24,98.67V192H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,98.67,128,40l88,58.66V192H192V136a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40ZM176,144v16H136V144Zm-56,16H80V144h40ZM80,176h40v16H80Zm56,0h40v16H136Z"/></svg></div><h3>Industrial Sheds</h3><p>We facilitate buying, selling, and rental of industrial sheds for various commercial purposes.</p></div>
+          </article>
+          <article class="card reveal" style="--d:160ms">
+            <div class="im"><img src="images/office-sign.webp" alt="The painted service board on the A.V.R. office wall" width="416" height="260" loading="lazy" decoding="async"></div>
+            <div class="bd"><div class="badge"><svg class="ico" width="30" height="30" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,152l-40,40L96,176,40,136,72.68,70.63,128,56l55.32,14.63L183.6,72H144L98.34,116.29a8,8,0,0,0,1.38,12.42C117.23,139.9,141,139.13,160,120Z" opacity="0.2"/><path d="M254.3,107.91,228.78,56.85a16,16,0,0,0-21.47-7.15L182.44,62.13,130.05,48.27a8.14,8.14,0,0,0-4.1,0L73.56,62.13,48.69,49.7a16,16,0,0,0-21.47,7.15L1.7,107.9a16,16,0,0,0,7.15,21.47l27,13.51,55.49,39.63a8.06,8.06,0,0,0,2.71,1.25l64,16a8,8,0,0,0,7.6-2.1l55.07-55.08,26.42-13.21a16,16,0,0,0,7.15-21.46Zm-54.89,33.37L165,113.72a8,8,0,0,0-10.68.61C136.51,132.27,116.66,130,104,122L147.24,80h31.81l27.21,54.41ZM41.53,64,62,74.22,36.43,125.27,16,115.06Zm116,119.13L99.42,168.61l-49.2-35.14,28-56L128,64.28l9.8,2.59-45,43.68-.08.09a16,16,0,0,0,2.72,24.81c20.56,13.13,45.37,11,64.91-5L188,152.66Zm62-57.87-25.52-51L214.47,64,240,115.06Zm-87.75,92.67a8,8,0,0,1-7.75,6.06,8.13,8.13,0,0,1-1.95-.24L80.41,213.33a7.89,7.89,0,0,1-2.71-1.25L51.35,193.26a8,8,0,0,1,9.3-13l25.11,17.94L126,208.24A8,8,0,0,1,131.82,217.94Z"/></svg></div><h3>Buying &amp; Selling</h3><p>Expert assistance in buying and selling properties, ensuring a smooth and transparent transaction process.</p></div>
+          </article>
+          </div>
         </div>
-        <div class="about-text fade-in-element">
-          <h2>About A.V.R. Real Estate</h2>
-          <p>
-            With 20+ years of experience in the real estate market, A.V.R.
-            Housing has established itself as a beacon of trust and reliability.
-            We are dedicated to helping our clients find the perfect property
-            that meets their needs, whether it's for residential, commercial, or
-            agricultural purposes.
-          </p>
-          <p>
-            Our mission is to simplify the process of buying, selling, and
-            renting properties by providing expert guidance and unparalleled
-            customer service. We believe in building long-lasting relationships
-            based on integrity and transparency.
-          </p>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="section">
-      <div class="container">
-        <div class="section-header fade-in-element">
-          <h2>What Our Clients Say</h2>
-          <p>Here are some of the 5-star reviews from our happy clients.</p>
-        </div>
-        <div class="testimonials-grid fade-in-element">
-          <div class="testimonial-card">
-            <div class="stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i
-              ><i class="fas fa-star"></i><i class="fas fa-star"></i
-              ><i class="fas fa-star"></i>
+      <!-- Requirements: switched off for now. Turn on with SHOW_REQUIREMENTS in script.js -->
+      <section class="sec" id="requirements" data-req hidden>
+        <div class="wrap">
+          <div class="sh reveal"><h2>Current Requirements</h2></div>
+          <div class="req">
+            <div class="rc reveal">
+              <h3>Wanted</h3>
+              <div class="rows" data-list="Wanted">
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,136v80H40V88l64,48V88l64,48Z" opacity="0.2"/><path d="M116,176a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h28A8,8,0,0,1,116,176Zm60-8H148a8,8,0,0,0,0,16h28a8,8,0,0,0,0-16Zm64,48a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16h8V88a8,8,0,0,1,12.8-6.4L96,120V88a8,8,0,0,1,12.8-6.4l38.74,29.05L159.1,29.74A16.08,16.08,0,0,1,174.94,16h18.12A16.08,16.08,0,0,1,208.9,29.74l15,105.13s.08.78.08,1.13v72h8A8,8,0,0,1,240,216Zm-77.86-94.4,8.53,6.4h36.11L193.06,32H174.94ZM48,208H208V144H168a8,8,0,0,1-4.8-1.6l-14.4-10.8,0,0L112,104v32a8,8,0,0,1-12.8,6.4L48,104Z"/></svg></div><div><b>Industrial land</b><span>Oragadam side</span></div><div class="sz">1 to 3 acres</div></div>
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M160,72V216L96,184V40Z" opacity="0.2"/><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg></div><div><b>Approved plot</b><span>Near Mevalurkuppam</span></div><div class="sz">1,200 to 2,400 sq ft</div></div>
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M138.54,149.46C106.62,96.25,149.18,43.05,239.63,48.37,245,138.82,191.75,181.39,138.54,149.46ZM16.26,88.26c-3.8,64.61,34.21,95,72.21,72.21C111.27,122.47,80.87,84.46,16.26,88.26Z" opacity="0.2"/><path d="M247.63,47.89a8,8,0,0,0-7.52-7.52c-51.76-3-93.32,12.74-111.18,42.22-11.8,19.48-11.78,43.16-.16,65.74a71.37,71.37,0,0,0-14.17,26.95L98.33,159c7.82-16.33,7.52-33.36-1-47.49C84.09,89.73,53.62,78,15.79,80.27a8,8,0,0,0-7.52,7.52c-2.23,37.83,9.46,68.3,31.25,81.5A45.82,45.82,0,0,0,63.44,176,54.58,54.58,0,0,0,87,170.33l25,25V224a8,8,0,0,0,16,0V194.51a55.61,55.61,0,0,1,12.27-35,73.91,73.91,0,0,0,33.31,8.4,60.9,60.9,0,0,0,31.83-8.86C234.89,141.21,250.67,99.65,247.63,47.89ZM86.06,146.74l-24.41-24.4a8,8,0,0,0-11.31,11.31l24.41,24.41c-9.61,3.18-18.93,2.39-26.94-2.46C32.47,146.31,23.79,124.32,24,96c28.31-.25,50.31,8.47,59.6,23.81C88.45,127.82,89.24,137.14,86.06,146.74Zm111.06-1.36c-13.4,8.11-29.15,8.73-45.15,2l53.69-53.7a8,8,0,0,0-11.31-11.32L140.65,136c-6.76-16-6.15-31.76,2-45.15,13.94-23,47-35.8,89.33-34.83C232.94,98.34,220.14,131.44,197.12,145.38Z"/></svg></div><div><b>Farm land</b><span>Within 20 km of Sriperumbudur</span></div><div class="sz">2 to 5 acres</div></div>
+              </div>
+              <a class="rlink" href="tel:+919841865705">Call 98418 65705 <svg class="ico" width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
             </div>
-            <p class="quote">
-              "Mr.RaviSankar is Very Helpful and a genuine person. He have very
-              much knowledge about the location. It is very hard to find such
-              genuine person in this field."
-            </p>
-            <p class="author">- Sundara Krishna Yadav</p>
-            <a
-              href="https://share.google/pMAwVvN16kPlJB713"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="source-link"
-            >
-              <p class="source">
-                Google Review <i class="fas fa-external-link-alt fa-xs"></i>
-              </p>
-            </a>
-          </div>
-          <div class="testimonial-card">
-            <div class="stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i
-              ><i class="fas fa-star"></i><i class="fas fa-star"></i
-              ><i class="fas fa-star"></i>
+            <div class="rc reveal" style="--d:80ms">
+              <h3>Available</h3>
+              <div class="rows" data-list="Available">
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M160,72V216L96,184V40Z" opacity="0.2"/><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg></div><div><b>Approved plots</b><span>Around Sriperumbudur</span></div><div class="sz">Several sizes</div></div>
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M184,128v64H72V128Z" opacity="0.2"/><path d="M240,184h-8V57.9l9.67-2.08a8,8,0,1,0-3.35-15.64l-224,48A8,8,0,0,0,16,104a8.16,8.16,0,0,0,1.69-.18L24,102.47V184H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,99,216,61.33V184H192V128a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40Zm136,53H80V136h96ZM80,168h96v16H80Z"/></svg></div><div><b>Warehouse for rent</b><span>Sriperumbudur to Tiruvallur road</span></div><div class="sz">20,000 to 50,000 sq ft</div></div>
+              <div class="row"><div class="ri"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M184,136v64H72V136Z" opacity="0.2"/><path d="M240,192h-8V98.67a16,16,0,0,0-7.12-13.31l-88-58.67a16,16,0,0,0-17.75,0l-88,58.67A16,16,0,0,0,24,98.67V192H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,98.67,128,40l88,58.66V192H192V136a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40ZM176,144v16H136V144Zm-56,16H80V144h40ZM80,176h40v16H80Zm56,0h40v16H136Z"/></svg></div><div><b>Industrial shed</b><span>Irungattukottai side</span></div><div class="sz">5,000 to 10,000 sq ft</div></div>
+              </div>
+              <a class="rlink" href="tel:+919841865705">Call 98418 65705 <svg class="ico" width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
             </div>
-            <p class="quote">
-              "a well knowleged agent show a variety of property"
-            </p>
-            <p class="author">- Sasi Kumar</p>
-            <a
-              href="https://share.google/KmZNcrjfm93fjc1Us"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="source-link"
-            >
-              <p class="source">
-                Google Review <i class="fas fa-external-link-alt fa-xs"></i>
-              </p>
-            </a>
-          </div>
-
-          <!-- Additional testimonials can be added here and will automatically adjust -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section fade-in-element">
-      <div class="container contact-content">
-        <h2>Get In Touch</h2>
-        <p>
-          Have questions or want to inquire about a property? Contact us today!
-          We are here to help you with all your real estate needs.
-        </p>
-        <div class="contact-details">
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <span>Venkateswara Nagar, Mevalurkuppam.</span>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <a href="tel:9841865704">9841865704</a>,
-            <a href="tel:9841865705">9841865705</a>
           </div>
         </div>
-        <div class="contact-buttons">
-          <a
-            href="https://wa.me/919841865704"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-btn whatsapp-btn"
-          >
-            Message on WhatsApp
-          </a>
-          <a
-            href="https://maps.app.goo.gl/RYyqAegdbvRDVE7eA"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-btn map-btn"
-          >
-            <i class="fas fa-map-marked-alt"></i> Open in Maps
-          </a>
+      </section>
+
+      <section class="sec band" id="about">
+        <div class="wrap about">
+          <div class="reveal">
+            <div class="sh"><h2>About A.V.R. Housing</h2></div>
+            <p>With 20+ years of experience in the real estate market, A.V.R. Housing has established itself as a beacon of trust and reliability. We are dedicated to helping our clients find the perfect property that meets their needs, whether it's for residential, commercial, or agricultural purposes.</p>
+            <p>Our mission is to simplify the process of buying, selling, and renting properties by providing expert guidance and unparalleled customer service. We believe in building long-lasting relationships based on integrity and transparency.</p>
+          </div>
+          <div class="stats reveal" style="--d:80ms">
+            <div class="stat"><b>20+</b><span>years of experience</span></div>
+            <div class="stat"><b>5.0</b><span>on Google reviews</span></div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Footer Section -->
-    <footer>
-      <div class="container">
-        <p>&copy; 2025 A.V.R. Real Estate and Housing. All Rights Reserved.</p>
-      </div>
-    </footer>
+      <section class="sec" id="reviews">
+        <div class="wrap">
+          <div class="sh reveal"><h2>What Our Clients Say</h2></div>
+          <div class="rev">
+          <figure class="q reveal" style="--d:0ms">
+            <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg></span>
+            <blockquote>&ldquo;Mr.RaviSankar is Very Helpful and a genuine person. He have very much knowledge about the location. It is very hard to find such genuine person in this field.&rdquo;</blockquote>
+            <figcaption><span class="av">S</span><span class="who"><b>Sundara Krishna Yadav</b><a href="https://share.google/pMAwVvN16kPlJB713" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a96,96,0,1,1-21.95-61.09,8,8,0,1,1-12.33,10.18A80,80,0,1,0,207.6,136H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128Z"/></svg> Google review</a></span></figcaption>
+          </figure>
+          <figure class="q reveal" style="--d:80ms">
+            <span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><svg class="ico" width="17" height="17" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg></span>
+            <blockquote>&ldquo;a well knowleged agent show a variety of property&rdquo;</blockquote>
+            <figcaption><span class="av">S</span><span class="who"><b>Sasi Kumar</b><a href="https://share.google/KmZNcrjfm93fjc1Us" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a96,96,0,1,1-21.95-61.09,8,8,0,1,1-12.33,10.18A80,80,0,1,0,207.6,136H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128Z"/></svg> Google review</a></span></figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
 
-    <!-- Floating Action Buttons -->
-    <div class="fab-container">
-      <div class="fab-item">
-        <span class="fab-label">Find Us</span>
-        <a
-          href="https://maps.app.goo.gl/RYyqAegdbvRDVE7eA"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="fab find-us"
-          aria-label="Find us on Google Maps"
-        >
-          <i class="fas fa-map-marked-alt"></i>
-        </a>
-      </div>
-      <div class="fab-item">
-        <span class="fab-label">Message Us</span>
-        <a
-          href="https://wa.me/919841865704"
-          target="_blank"
-          class="fab whatsapp"
-          aria-label="Message us on WhatsApp"
-        >
-          <i class="fab fa-whatsapp fa-2x"></i>
-        </a>
-      </div>
-      <div class="fab-item">
-        <span class="fab-label">Call Us</span>
-        <a href="tel:9841865704" class="fab phone" aria-label="Call us">
-          <i class="fas fa-phone fa-lg"></i>
-        </a>
-      </div>
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div class="reveal">
+            <h2>Get In Touch</h2>
+            <p>Have questions or want to inquire about a property? Contact us today! We are here to help you with all your real estate needs.</p>
+            <a class="big" href="tel:+919841865705">98418 65705</a>
+            <div class="cta">
+              <a class="callbtn" href="tel:+919841865705"><span class="ci"><svg class="ico" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,117.39,96c-.18.27-.37.52-.57.77L96,121.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,231.88,175.08Z"/></svg></span><span><small>Call now</small><b>98418 65705</b></span></a>
+              <a class="wabtn" href="https://wa.me/919841865705" target="_blank" rel="noopener"><svg class="ico" width="26" height="26" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></svg>WhatsApp us</a>
+            </div>
+          </div>
+          <div class="addr reveal" style="--d:80ms">
+            <div><svg class="ico" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"/></svg><span>Venkateswara Nagar, Mevalurkuppam.<br /><a href="https://maps.app.goo.gl/RYyqAegdbvRDVE7eA" target="_blank" rel="noopener">Open in Maps</a></span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">&copy; <span id="year">2027</span> A.V.R. Real Estate and Housing. All Rights Reserved.</footer>
+
+    <div class="fab">
+      <a class="m" href="https://maps.app.goo.gl/RYyqAegdbvRDVE7eA" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"/></svg></a>
+      <a class="w" href="https://wa.me/919841865705" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg class="ico" width="28" height="28" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></svg></a>
+      <a class="c" href="tel:+919841865705" aria-label="Call us"><svg class="ico" width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,117.39,96c-.18.27-.37.52-.57.77L96,121.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,231.88,175.08Z"/></svg></a>
     </div>
 
-    <!-- JavaScript File -->
+    <script>window.AVR_ICONS = {"plots": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M160,72V216L96,184V40Z\" opacity=\"0.2\"/><path d=\"M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z\"/></svg>", "farm": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M138.54,149.46C106.62,96.25,149.18,43.05,239.63,48.37,245,138.82,191.75,181.39,138.54,149.46ZM16.26,88.26c-3.8,64.61,34.21,95,72.21,72.21C111.27,122.47,80.87,84.46,16.26,88.26Z\" opacity=\"0.2\"/><path d=\"M247.63,47.89a8,8,0,0,0-7.52-7.52c-51.76-3-93.32,12.74-111.18,42.22-11.8,19.48-11.78,43.16-.16,65.74a71.37,71.37,0,0,0-14.17,26.95L98.33,159c7.82-16.33,7.52-33.36-1-47.49C84.09,89.73,53.62,78,15.79,80.27a8,8,0,0,0-7.52,7.52c-2.23,37.83,9.46,68.3,31.25,81.5A45.82,45.82,0,0,0,63.44,176,54.58,54.58,0,0,0,87,170.33l25,25V224a8,8,0,0,0,16,0V194.51a55.61,55.61,0,0,1,12.27-35,73.91,73.91,0,0,0,33.31,8.4,60.9,60.9,0,0,0,31.83-8.86C234.89,141.21,250.67,99.65,247.63,47.89ZM86.06,146.74l-24.41-24.4a8,8,0,0,0-11.31,11.31l24.41,24.41c-9.61,3.18-18.93,2.39-26.94-2.46C32.47,146.31,23.79,124.32,24,96c28.31-.25,50.31,8.47,59.6,23.81C88.45,127.82,89.24,137.14,86.06,146.74Zm111.06-1.36c-13.4,8.11-29.15,8.73-45.15,2l53.69-53.7a8,8,0,0,0-11.31-11.32L140.65,136c-6.76-16-6.15-31.76,2-45.15,13.94-23,47-35.8,89.33-34.83C232.94,98.34,220.14,131.44,197.12,145.38Z\"/></svg>", "ind": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M216,136v80H40V88l64,48V88l64,48Z\" opacity=\"0.2\"/><path d=\"M116,176a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h28A8,8,0,0,1,116,176Zm60-8H148a8,8,0,0,0,0,16h28a8,8,0,0,0,0-16Zm64,48a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16h8V88a8,8,0,0,1,12.8-6.4L96,120V88a8,8,0,0,1,12.8-6.4l38.74,29.05L159.1,29.74A16.08,16.08,0,0,1,174.94,16h18.12A16.08,16.08,0,0,1,208.9,29.74l15,105.13s.08.78.08,1.13v72h8A8,8,0,0,1,240,216Zm-77.86-94.4,8.53,6.4h36.11L193.06,32H174.94ZM48,208H208V144H168a8,8,0,0,1-4.8-1.6l-14.4-10.8,0,0L112,104v32a8,8,0,0,1-12.8,6.4L48,104Z\"/></svg>", "ware": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M184,128v64H72V128Z\" opacity=\"0.2\"/><path d=\"M240,184h-8V57.9l9.67-2.08a8,8,0,1,0-3.35-15.64l-224,48A8,8,0,0,0,16,104a8.16,8.16,0,0,0,1.69-.18L24,102.47V184H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,99,216,61.33V184H192V128a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40Zm136,53H80V136h96ZM80,168h96v16H80Z\"/></svg>", "shed": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M184,136v64H72V136Z\" opacity=\"0.2\"/><path d=\"M240,192h-8V98.67a16,16,0,0,0-7.12-13.31l-88-58.67a16,16,0,0,0-17.75,0l-88,58.67A16,16,0,0,0,24,98.67V192H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM40,98.67,128,40l88,58.66V192H192V136a8,8,0,0,0-8-8H72a8,8,0,0,0-8,8v56H40ZM176,144v16H136V144Zm-56,16H80V144h40ZM80,176h40v16H80Zm56,0h40v16H136Z\"/></svg>", "deal": "<svg class=\"ico\" width=\"24\" height=\"24\" viewBox=\"0 0 256 256\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M200,152l-40,40L96,176,40,136,72.68,70.63,128,56l55.32,14.63L183.6,72H144L98.34,116.29a8,8,0,0,0,1.38,12.42C117.23,139.9,141,139.13,160,120Z\" opacity=\"0.2\"/><path d=\"M254.3,107.91,228.78,56.85a16,16,0,0,0-21.47-7.15L182.44,62.13,130.05,48.27a8.14,8.14,0,0,0-4.1,0L73.56,62.13,48.69,49.7a16,16,0,0,0-21.47,7.15L1.7,107.9a16,16,0,0,0,7.15,21.47l27,13.51,55.49,39.63a8.06,8.06,0,0,0,2.71,1.25l64,16a8,8,0,0,0,7.6-2.1l55.07-55.08,26.42-13.21a16,16,0,0,0,7.15-21.46Zm-54.89,33.37L165,113.72a8,8,0,0,0-10.68.61C136.51,132.27,116.66,130,104,122L147.24,80h31.81l27.21,54.41ZM41.53,64,62,74.22,36.43,125.27,16,115.06Zm116,119.13L99.42,168.61l-49.2-35.14,28-56L128,64.28l9.8,2.59-45,43.68-.08.09a16,16,0,0,0,2.72,24.81c20.56,13.13,45.37,11,64.91-5L188,152.66Zm62-57.87-25.52-51L214.47,64,240,115.06Zm-87.75,92.67a8,8,0,0,1-7.75,6.06,8.13,8.13,0,0,1-1.95-.24L80.41,213.33a7.89,7.89,0,0,1-2.71-1.25L51.35,193.26a8,8,0,0,1,9.3-13l25.11,17.94L126,208.24A8,8,0,0,1,131.82,217.94Z\"/></svg>"};</script>
     <script src="script.js"></script>
   </body>
 </html>
