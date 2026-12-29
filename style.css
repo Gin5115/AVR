@@ -9,8 +9,8 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 .serif{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
 .ico{display:block;flex:none}
-.bn-s,.lg-d,.dark .lg-l,.sun,.dark .moon,.tbtn.menu{display:none}
-.dark .lg-d,.dark .sun{display:block}
+.bn-s,.lg-d,.dark .lg-l,.tbtn .sun,.dark .tbtn .moon,.tbtn.menu{display:none}
+.dark .lg-d,.dark .tbtn .sun{display:block}
 /* header */
 .hdr{position:sticky;top:0;z-index:30;background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .hdr .wrap{display:flex;align-items:center;gap:24px;height:76px}
@@ -45,7 +45,6 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:26px;border-top:1px solid var(--rule);font-size:15px;color:var(--muted)}
 .trust div{white-space:nowrap;display:flex;align-items:center;gap:8px}
 .trust b{color:var(--ink)}
-.stars{display:flex;gap:2px;color:#E2A93B}
 .frame{position:relative}
 .frame .ph{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.3}
 .frame .ph img{width:100%;height:100%;object-fit:cover;display:block}
@@ -150,7 +149,6 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 }
 
 .hero h1{margin-bottom:34px}
-.ico{display:block;flex:none}
 /* scroll reveal, like the old site: plays once */
 .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
 .js .reveal.in{opacity:1;transform:none}

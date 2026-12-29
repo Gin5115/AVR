@@ -23,11 +23,15 @@ document.addEventListener("DOMContentLoaded", () => {
   // --- Light and dark mode ---
   const toggle = document.getElementById("theme-toggle");
   if (toggle) {
+    const label = () =>
+      toggle.setAttribute("aria-label", root.classList.contains("dark") ? "Switch to light mode" : "Switch to dark mode");
+    label();
     toggle.addEventListener("click", () => {
       const next = root.classList.contains("dark") ? "light" : "dark";
       root.classList.remove("light", "dark");
       root.classList.add(next);
       localStorage.setItem("theme", next);
+      label();
     });
   }
 
